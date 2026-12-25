@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "unzip -o dean-website.zip && cd dean && npm install",
+  "buildCommand": "cd dean && npm run build",
+  "outputDirectory": "dean/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
